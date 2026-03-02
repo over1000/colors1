@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors Lesson</title>
+    <style>
+        /* لجعل الصورة تظهر في المنتصف وتناسب حجم الشاشة */
+        body { margin: 0; padding: 0; text-align: center; background-color: #f0f0f0; }
+        img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    </style>
+</head>
+<body>
+
+    <img src="color1.png" usemap="#image-map">
+
+    <map name="image-map">
+        <area target="" alt="" title="" href="javascript:speak('colors')" coords="632,180,1790,427" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('white')" coords="650,710,1228,881" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('black')" coords="1737,695,2300,883" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('red')" coords="705,1173,1106,1370" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('green')" coords="1792,1177,2337,1401" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('orange')" coords="656,1618,1336,1799" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('violet')" coords="1752,1644,2346,1824" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('brown')" coords="639,2051,1301,2255" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('blue')" coords="1822,2089,2313,2284" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('pink')" coords="667,2575,1156,2797" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('yellow')" coords="1612,2610,2351,2823" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('gray')" coords="674,3047,1233,3294" shape="rect">
+        <area target="" alt="" title="" href="javascript:speak('lime')" coords="1800,3029,2324,3272" shape="rect">
+    </map>
+
+    <script>
+        function speak(word) {
+            // إلغاء أي نطق جاري حالياً لتجنب تداخل الأصوات
+            window.speechSynthesis.cancel();
+            
+            const msg = new SpeechSynthesisUtterance(word);
+            msg.lang = 'en-US'; // لغة إنجليزية
+            msg.rate = 0.9;     // سرعة النطق (يمكنك تعديلها)
+            window.speechSynthesis.speak(msg);
+        }
+    </script>
+
+</body>
+</html>
